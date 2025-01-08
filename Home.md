@@ -4,7 +4,7 @@ With built-in support for mouse control, time dilation, and input mode managemen
 
 **Document**：[Github](https://github.com/nozomanai/UIManagerSystemDoc/wiki)
 
-**Demo Results Display**：[Youtube Video](https://youtu.be/tQ5sd_KP-IM)
+**Demo Results Display**：[Youtube Video](https://www.youtube.com/watch?v=VXRUdhrG2jM)
 
 <br>
 
